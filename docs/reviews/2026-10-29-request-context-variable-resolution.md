@@ -10,7 +10,7 @@ VORA MAIN → DOCS 허브 → WORD 실행 도구의 실제 호출에서 인증�
 
 ## 검증
 
--   기존 코드에서 실제 요청 context/locale, 기본값 없는 변수, 후속 요청의 context 검사가 실패함을 재현했다.
--   수정 후 기존 API 권한·도구 ID 회귀 5개와 요청값 치환·거부·요청 격리·기본값 없는 변수 회귀 4개가 통과한다.
--   MAIN의 DOCS 허브에 4제품 context와 locale의 명시 매핑을 추가했다. 원래 generic context/source 매핑과 그 외 그래프/API 설정은 보존했다. 사용자 권한을 추가하거나 자식 도구 활성 map을 복사하지 않는다.
--   운영 배포와 실제 MAIN 호출 결과는 VORA WORD의 `docs/handoff/2026-10-29-template-fill-launch.md`에서 별도로 기록한다. 단위 검사 통과를 운영 완료로 대신하지 않는다.
+- 기존 코드에서 실제 요청 context/locale, 기본값 없는 변수, 후속 요청의 context 검사가 실패함을 재현했다.
+- 수정 후 기존 API 권한·도구 ID 회귀 5개와 요청값 치환·거부·요청 격리·기본값 없는 변수 회귀 4개가 통과한다.
+- MAIN의 DOCS 허브에 4제품 context와 locale의 명시 매핑을 추가했다. 원래 generic context/source 매핑과 그 외 그래프/API 설정은 보존했다. 사용자 권한을 추가하거나 자식 도구 활성 map을 복사하지 않는다.
+- 운영 배포와 실제 MAIN 호출 결과는 VORA WORD의 `docs/handoff/2026-10-29-template-fill-launch.md`에서 별도로 기록한다. 단위 검사 통과를 운영 완료로 대신하지 않는다.
